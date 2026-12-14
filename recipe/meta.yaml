@@ -3,7 +3,7 @@
 
 package:
   name: r-cobalt
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e4c558eeb6c0c39df733c2dc7c31933ce0f9292332a895e9bcce9b0b41b318bf
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
